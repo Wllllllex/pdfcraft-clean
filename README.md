@@ -88,7 +88,7 @@ powershell -ExecutionPolicy Bypass -File install/install.ps1 -Target "D:\Apps\Pd
 1. **二进制未入库**：`pdfcraft.exe` 约 197 MB、`pdfcraft-cli.exe` 约 90 MB，单个文件超过 GitHub 100 MB 上限，因此这里只放源码，发行包另行分发。
 2. **CLI 的 `strip-scan-stamp` 实现不在本快照里**：发行包中的 `pdfcraft-cli.exe` 带这个子命令（`pdfcraft-cli --help` 可见），但 `apps/pdfcraft-cli/` 源码里没有对应实现，说明当时的 CLI 改动未留存。用本仓库重新编译出的 CLI 不含该子命令，UI 会提示「未找到扫描标记」。补上它是后续第一项工作。
 3. **依赖路径是构建机绝对路径**：见「构建」一节，不改 `Cargo.toml` 无法编译。
-4. **中文词条未包含**：`craft-i18n.rev` 为空文件，词条目录需自行准备。
+4. **中文词条未包含**：`craft-i18n.rev` 只记录上游 craft-i18n 的 commit（`866aff7…`），词条目录需自行准备。
 
 ## 使用范围与免责
 
