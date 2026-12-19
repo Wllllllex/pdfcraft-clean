@@ -1,0 +1,121 @@
+
+[patch."https://github.com/storytold/craft-libs?rev=c07d46d7d62e9fd1ca191501cdd93d9bed3d14ae"]
+craft = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/craft" }
+craft-atomic = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/atomic" }
+craft-automation = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/automation" }
+craft-behavior = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/behavior" }
+craft-browse = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/browse" }
+craft-cfb = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/cfb" }
+craft-cloud-ui = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/cloud-ui" }
+craft-cms = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/cms" }
+craft-codepage = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/codepage" }
+craft-color-ui = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/color-ui" }
+craft-control = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/control" }
+craft-csv = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/csv" }
+craft-dds = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/dds" }
+craft-dialogs = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/dialogs" }
+craft-docpath = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/docpath" }
+craft-docx = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/docx" }
+craft-draw = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/draw" }
+craft-drawingml = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/drawingml" }
+craft-flow = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/flow" }
+craft-font-catalog = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/font-catalog" }
+craft-font-manager = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/font-manager" }
+craft-font-store = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/font-store" }
+craft-fonts-build = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/fonts-build" }
+craft-host = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/host" }
+craft-html = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/html" }
+craft-i18n = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/i18n" }
+craft-image-codecs = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/image-codecs" }
+craft-imaging = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/imaging" }
+craft-jpeg = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/jpeg" }
+craft-jsonrpc = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/jsonrpc" }
+craft-keymap = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/keymap" }
+craft-markdown = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/markdown" }
+craft-math = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/math" }
+craft-mcp-server = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/mcp-server" }
+craft-menu = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/menu" }
+craft-metadata = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/metadata" }
+craft-metafile = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/metafile" }
+craft-mime = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/mime" }
+craft-offcrypto = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/offcrypto" }
+craft-opc = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/opc" }
+craft-pages = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/pages" }
+craft-pdf = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/pdf" }
+craft-pkcs7 = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/pkcs7" }
+craft-platform = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/platform" }
+craft-pptx = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/pptx" }
+craft-prc = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/prc" }
+craft-print = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/print" }
+craft-quit = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/quit" }
+craft-review = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/review" }
+craft-rtf = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/rtf" }
+craft-settings = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/settings" }
+craft-stream-codecs = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/stream-codecs" }
+craft-svg = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/svg" }
+craft-table = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/table" }
+craft-text = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/text" }
+craft-theme = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/theme" }
+craft-theme-store = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/theme-store" }
+craft-tiff = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/tiff" }
+craft-time = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/time" }
+craft-timeline = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/timeline" }
+craft-tracked = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/tracked" }
+craft-ui = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/ui" }
+craft-ui-canvas = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/ui-canvas" }
+craft-ui-contract = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/ui-contract" }
+craft-ui-macros = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/ui-macros" }
+craft-ui-panels = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/ui-panels" }
+craft-ui-patterns = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/ui-patterns" }
+craft-ui-shell = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/ui-shell" }
+craft-ui-widgets = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/ui-widgets" }
+craft-update = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/update" }
+craft-web-api = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/web-api" }
+craft-web-host = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/web-host" }
+craft-win32 = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/win32" }
+craft-window = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/window" }
+craft-wordmodel = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/wordmodel" }
+craft-xfa = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/xfa" }
+craft-xfdf = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/xfdf" }
+craft-xml = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/xml" }
+craft-zip = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/crates/zip" }
+hayro = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/vendor/hayro" }
+hayro-cmap = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/vendor/hayro-cmap" }
+hayro-interpret = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/vendor/hayro-interpret" }
+hayro-jbig2 = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/vendor/hayro-jbig2" }
+hayro-postscript = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/vendor/hayro-postscript" }
+hayro-syntax = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/vendor/hayro-syntax" }
+linesweeper = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-c07d46d/vendor/linesweeper" }
+
+[patch."https://github.com/storytold/craft-libs?rev=8945bdb09b36245a1d442438ce8876377ef430d0"]
+craft-nightly = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/craft-libs-8945bdb/crates/nightly" }
+
+[patch."https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f"]
+craft-winprint-gdi = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/winprint-64e7afd/crates/gdi" }
+
+[patch."https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560"]
+ecolor = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/egui-f502528/crates/ecolor" }
+eframe = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/egui-f502528/crates/eframe" }
+egui = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/egui-f502528/crates/egui" }
+egui-wgpu = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/egui-f502528/crates/egui-wgpu" }
+egui-winit = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/egui-f502528/crates/egui-winit" }
+egui_extras = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/egui-f502528/crates/egui_extras" }
+egui_glow = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/egui-f502528/crates/egui_glow" }
+egui_kittest = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/egui-f502528/crates/egui_kittest" }
+emath = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/egui-f502528/crates/emath" }
+epaint = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/egui-f502528/crates/epaint" }
+epaint_default_fonts = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/egui-f502528/crates/epaint_default_fonts" }
+
+[patch."https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e"]
+vectorcraft-geom = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/vectorcraft-6b3a6b8/crates/geom" }
+vectorcraft-pathops = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/vectorcraft-6b3a6b8/crates/pathops" }
+
+[patch."https://github.com/storytold/winit.git?rev=0dfcec0eb62fda5904137a63a6dd0c3d83295f45"]
+winit = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/winit-0dfcec0" }
+
+[patch."https://github.com/storytold/winprint.rs?rev=5f80b9baf6b58937c401656634e42d33f00ddf49"]
+winprint = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/winprint-5f80b9b" }
+
+[patch."https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57"]
+winprint = { path = "C:/Users/2510010002/AppData/Local/Programs/PdfCraft/vendor-git/winprint-8ae097e" }
+

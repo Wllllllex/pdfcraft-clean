@@ -1,0 +1,20 @@
+*~
+plan/
+/target
+/dist
+/corpus
+/log
+.DS_Store
+/fuzz-out
+/assets/models
+# A craft-fonts checkout used as the optional CRAFT_FONTS_DIR build input (CI and releases put it here).
+/craft-fonts
+.claude/
+
+# --- 本地整理补充：发行包与编译产物不入库 ---
+/程序/
+/install/程序/
+*.exe
+*.dll
+*.pdb
+*.msi
